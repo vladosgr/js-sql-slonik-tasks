@@ -32,7 +32,7 @@ docker rm postgres-js-sql-slonik
 Перейдите в каталог нужного задания, например:
 
 ```bash
-cd js-sql-slonik-tasks/1
+cd js-sql-slonik-tasks/
 ```
 
 Установка зависимостей:
